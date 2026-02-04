@@ -1,0 +1,13 @@
+diff --git a/node_modules/react-native-worklets/android/build.gradle b/node_modules/react-native-worklets/android/build.gradle
+index 61c565b..cc26a19 100644
+--- a/node_modules/react-native-worklets/android/build.gradle
++++ b/node_modules/react-native-worklets/android/build.gradle
+@@ -45,7 +45,7 @@ def resolveReactNativeDirectory() {
+ def getReactNativeVersion() {
+     def reactNativeRootDir = resolveReactNativeDirectory()
+     def reactProperties = new Properties()
+-    file("$reactNativeRootDir/ReactAndroid/gradle.properties").withInputStream { reactProperties.load(it) }
++    file("$reactNativeRootDir/react-native/ReactAndroid/gradle.properties").withInputStream { reactProperties.load(it) }
+     return reactProperties.getProperty("VERSION_NAME")
+ }
+ 

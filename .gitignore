@@ -1,0 +1,99 @@
+# OSX
+.DS_Store
+
+# Xcode
+build/
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata
+*.xccheckout
+*.moved-aside
+DerivedData
+*.hmap
+*.ipa
+*.xcuserstate
+*.xcscmblueprint
+**/.xcode.env.local
+
+# Xcode Patch
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+!*.xcodeproj/xcshareddata/
+!*.xcworkspace/contents.xcworkspacedata
+**/xcshareddata/WorkspaceSettings.xcsettings
+
+# Android
+*.iml
+.idea/
+.gradle
+local.properties
+build/
+*.hprof
+*.apk
+*.aab
+*.keystore
+!debug.keystore
+*.jks
+.cxx/
+.externalNativeBuild
+captures/
+
+# node.js
+node_modules/
+!**/node_modules/**/*.lock
+npm-debug.log
+lerna-debug.log
+.pnpm-debug.log
+
+# React Native
+.metro-health-check*
+.metro/
+.metro-cache/
+*.jsbundle
+*.bundle
+
+# CocoaPods / Bundler
+vendor/
+**/Pods/
+!**/Pods/**/*.lock
+ios/Pods/
+!ios/Pods/**/*.lock
+ios/Flipper-*
+
+# Environment variables
+.env
+.env.local
+.env*.local
+
+# TypeScript
+*.tsbuildinfo
+
+# Testing
+/coverage
+*.lcov
+
+# Logs
+*.log
+npm-debug.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.idea
+
+# Build outputs
+dist/
+out/
+*.app
+*.dSYM
+
+# Lock files - explicitly include all .lock files
+!**/*.lock

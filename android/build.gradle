@@ -1,0 +1,31 @@
+// Top-level build file where you can add configuration options common to all sub-projects/modules.
+
+plugins {
+    id("com.android.application") version "8.12.0" apply false
+    id("com.android.library") version "8.12.0" apply false
+
+    // single Kotlin plugin definition here (no classpath elsewhere)
+    id("org.jetbrains.kotlin.android") version "1.9.22" apply false
+
+    id("com.facebook.react") version "0.83.1" apply false
+}
+
+allprojects {
+    configurations.all {
+        resolutionStrategy {
+            // Each sub-project that uses Hermes gets a copy of the Hermes engine from the
+            // react-native gradle plugin. So we can make sure that all sub-projects use
+            // the same engine. Version must match React Native / RNGP (e.g. 0.83.1).
+            force("com.facebook.react:hermes-android:0.83.1")
+        }
+    }
+}
+
+ext {
+    // buildToolsVersion = "34.0.0"
+    buildToolsVersion = "35.0.0"
+    minSdkVersion = 24
+    compileSdkVersion = 35
+    targetSdkVersion = 35
+    ndkVersion = "27.1.12297006"
+}
